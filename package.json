@@ -2,8 +2,8 @@
   "name": "viteportfolio",
   "version": "0.0.0",
   "scripts": {
-    "dev": "vite",
-    "build": "set NODE_OPTIONS=--max-old-space-size=16192 && tsc && vite build",
+    "dev": "node init && vite",
+    "build": "node init && set NODE_OPTIONS=--max-old-space-size=16192 && tsc && vite build",
     "preview": "vite preview"
   },
   "dependencies": {
